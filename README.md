@@ -13,4 +13,9 @@ I'm not a pro yet, just trying to stay consistent and document what I learn alon
 `Python` `C` `Git` `VS Code`
 
 *Always open to learning new things or collaborating on simple beginner projects.*
+### Featured Projects
+- **[Hostel Expense Tracker](https://github.com/ankitbsoft7203-tech/hostel-expense-tracker)** — A simple Python CLI tool to track daily hostel expenses in a CSV file.
+- **[Simple CLI Calculator](https://github.com/ankitbsoft7203-tech/simple-cli-calculator)** — Menu-driven Python calculator practicing functions, loops, and error handling.
+- **[LeetCode Python Solutions](https://github.com/ankitbsoft7203-tech/leetcode-python-solutions)** — My daily DSA and Python problem-solving log.
+
 
